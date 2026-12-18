@@ -1,0 +1,6 @@
+# Dependencias para la simulación digital del Tema 9 (Video)
+# Instalar con:  pip install -r requirements.txt
+
+opencv-contrib-python>=4.8.0   # incluye los trackers de cv2.legacy (KCF, CSRT, MOSSE...)
+numpy>=1.24
+scipy>=1.10                    # algoritmo Húngaro: linear_sum_assignment
